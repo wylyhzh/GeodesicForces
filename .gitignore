@@ -1,0 +1,10 @@
+*.o
+*.so
+*.mod
+*.log
+*.h5
+*.hdf5
+*~
+.__nofsmount__
+.vscode/
+__pycache__/
